@@ -387,6 +387,24 @@
     },
     {
         "keywords": ["jam operasional", "jam operasionalnya", "jam kerja petugas", "jam kerja prodi", "petugas prodi"],
-        "answer": "Jam operasional petugas program studi tidak ditentukan karena jadwalnya tidak resmi. Silakan menghubungi staf akademik program studi teknik informatika, yaitu abangda Habibi Lubis, S.E."
+        "answer": "Jam operasional layanan akademik prodi teknik informatika uisu adalah senin sampai kamis pukul 08.00 - 12.00 wib dan 13.00 - 16.00 wib. jumat pukul 08.00 - 12.00 dan 13.30 - 16.00. sabtu pukul 08.00 - 12.00 wib. Silakan menghubungi staf akademik program studi teknik informatika, yaitu abangda Habibi Lubis, S.E."
+    },
+        {
+        "keywords": ["akreditasi", "akreditasi uisu"],
+        "answer": [
+            "Universitas Islam Sumatera Utara (UISU) Medan memiliki akreditasi institusi Unggul dari BAN-PT berdasarkan SK No. 2796/SK/BAN-PT/Ak/PT/X/2025 7 dengan masa berlaku Oktober 2025 sampai dengan 7 Oktober 2030..",
+            "Program studi Teknik Informatika (S1) di Universitas Islam Sumatera Utara (UISU) terakreditasi Baik Sekali oleh Lembaga Akreditasi Mandiri Informatika dan Komputer (LAM INFOKOM) berdasarkan SK Nomor 249/SK/LAM-INFOKOM/Ak/S/VIII/2025 dengan masa berlaku: 18 Agustus 2025 – 18 Agustus 2030.",
+        ]
+    },
+            {
+        "keywords": ["fasilitas", "fasilitas prodi teknik informatika"],
+        "answer": [
+            "ruang kelas nyaman dengan ac dan wifi",
+            "lab. jaringan komputer dan sistem digital",
+            "lab. mikroprosesor, sistem pangkalan data, pemrograman dan algoritma ",
+            "perpustakaan dan repositori",
+            "mesjid",
+            "sarana pendukung seperti auditorium, ruang serbaguna, sistem layanan terpadu berbasis online yaitu siakad dan sisfo, lapangan olahraga, klinik kesehatan, area parkir luas, toilet yang bersih dan nyaman."
+        ]
     }
 ]
